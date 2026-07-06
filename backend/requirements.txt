@@ -1,0 +1,12 @@
+fastapi[all]
+uvicorn[standard]
+python-dotenv
+python-multipart
+pydantic-settings
+docling
+chromadb
+sentence-transformers
+google-genai
+soundfile
+websockets
+aiofiles
